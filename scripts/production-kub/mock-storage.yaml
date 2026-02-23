@@ -20,7 +20,7 @@ spec:
     spec:
       containers: 
       - name: video-storage
-        image: $CONTAINER_REGISTRY/mock-storage:1
+        image: devop1.azurecr.io/mock-storage:1
         imagePullPolicy: IfNotPresent
         env:
         - name: PORT
